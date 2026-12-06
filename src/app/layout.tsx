@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Lahana Deling — Nutrition Student Portfolio",
   description:
-    "Personal portfolio of Lahana Deling, a 6th-semester Nutrition Science student (S1 Gizi) at Universitas Muhammadiyah Cirebon with GPA 3.86. Passionate about food quality, nutrition, and healthy living.",
+    "Personal portfolio of Lahana Deling, a Nutrition Science graduate (S1 Gizi) at Universitas Muhammadiyah Cirebon with GPA 3.38. Passionate about food quality, nutrition, and healthy living.",
   icons: {
     icon: "/favicon.ico",
   },

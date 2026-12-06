@@ -113,10 +113,10 @@ export default function AboutSection() {
                 {/* Profile Photo: Authentic Portrait of Lahana Deling */}
                 <div className="relative w-56 sm:w-64 md:w-72 aspect-[712/1024] flex items-end justify-center">
                   <Image
-                    src="/deling3.png"
+                    src="/images/Deling2.jpeg"
                     alt="Lahana Deling — Nutrition Graduate Portrait"
-                    width={712}
-                    height={1024}
+                    width={960}
+                    height={1280}
                     className="w-full h-auto object-contain object-bottom drop-shadow-md select-none pointer-events-none"
                   />
                 </div>

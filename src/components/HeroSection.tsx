@@ -166,13 +166,13 @@ export default function HeroSection() {
                   <SpiralDoodle className="w-10 h-14 lg:w-12 lg:h-16 text-black opacity-75" />
                 </div>
 
-                {/* Profile Image of Lahana Deling (Original Pose & Photo) */}
-                <div className="relative w-52 sm:w-60 md:w-68 lg:w-76 aspect-[800/1024] flex items-end justify-center">
+                {/* Profile Image of Lahana Deling (Pose: Kedua tangan mengepal di samping bahu) */}
+                <div className="relative w-56 sm:w-64 md:w-72 lg:w-80 aspect-[3/4] flex items-end justify-center">
                   <Image
-                    src="/deling1.png"
+                    src="/images/deling.png"
                     alt="Lahana Deling — Nutrition Graduate"
-                    width={800}
-                    height={1024}
+                    width={1086}
+                    height={1448}
                     priority
                     className="w-full h-auto object-contain object-bottom drop-shadow-[0_15px_30px_rgba(0,0,0,0.18)] select-none pointer-events-none"
                   />

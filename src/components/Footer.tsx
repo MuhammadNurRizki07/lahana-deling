@@ -5,9 +5,10 @@ import { useLanguage } from "@/context/LanguageContext";
 
 export default function Footer() {
   const { t } = useLanguage();
-  const email = "lahanadeling@gmail.com";
-  const phone = "083185379183";
-  const waLink = "https://wa.me/6283185379183";
+  const email = "lahanadeling23@gmail.com";
+  const phone = "085212865359";
+  const waLink = "https://wa.me/6285212865359";
+  const linkedIn = "https://www.linkedin.com/in/lahana-deling-a20604454";
 
   return (
     <footer id="contact" className="relative w-full pt-20 pb-12 px-4 sm:px-8 lg:px-16 bg-[#080908] border-t border-white/10 overflow-hidden">
@@ -60,20 +61,36 @@ export default function Footer() {
           </div>
 
           {/* Contact Direct Info Pills */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full max-w-lg">
-            <div className="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 w-full max-w-4xl">
+            <a
+              href={`mailto:${email}`}
+              className="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center gap-3"
+            >
               <Mail className="w-4 h-4 text-[#8CF12E]" />
-              <span className="text-xs sm:text-sm font-semibold text-zinc-300">
+              <span className="text-xs sm:text-sm font-semibold text-zinc-300 break-all">
                 {email}
               </span>
-            </div>
+            </a>
 
-            <div className="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center gap-3">
+            <a
+              href={`tel:${phone}`}
+              className="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center gap-3"
+            >
               <Phone className="w-4 h-4 text-[#8CF12E]" />
               <span className="text-xs sm:text-sm font-semibold text-zinc-300">
                 {phone}
               </span>
-            </div>
+            </a>
+
+            <a
+              href={linkedIn}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center gap-3 text-xs sm:text-sm font-semibold text-zinc-300"
+            >
+              <ArrowUpRight className="w-4 h-4 text-[#8CF12E] shrink-0" />
+              <span>LinkedIn</span>
+            </a>
           </div>
 
         </div>

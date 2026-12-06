@@ -21,14 +21,14 @@ export const en = {
     btnConnect: "Let's Connect",
     btnExperience: "View Experience",
     academicBadge: "S1 GIZI",
-    gpaValue: "3.54",
+    gpaValue: "3.38",
     gpaScale: "/ 4.00",
     gpaLabel: "Cumulative GPA",
     university: "Universitas Muhammadiyah Cirebon",
     graduateLabel: "Nutrition Science Graduate",
     stats: [
       { value: "S1 Gizi", label: "Nutrition Graduate" },
-      { value: "3.54", label: "Cumulative GPA" },
+      { value: "3.38", label: "Cumulative GPA" },
       { value: "2", label: "Work Experiences" },
       { value: "2022", label: "University Start Year" },
     ],
@@ -39,13 +39,13 @@ export const en = {
     headlineHighlight: "Nutrition",
     headlinePart2: "& Healthy Living",
     description:
-      "My name is Lahana Deling, a Nutrition graduate from Universitas Muhammadiyah Cirebon with a GPA of 3.54. I am a dedicated, detail-oriented, and highly responsible individual with a strong passion for food, nutrition, and healthy living. Through my academic background and practical work experiences, I have developed solid capabilities in communication, teamwork, food production, customer service, and workplace hygiene and sanitation.",
+      "My name is Lahana Deling, a Nutrition graduate from Universitas Muhammadiyah Cirebon with a GPA of 3.38. I am a dedicated, detail-oriented, and highly responsible individual with a strong passion for food, nutrition, and healthy living. Through my academic background and practical work experiences, I have developed solid capabilities in communication, teamwork, food production, customer service, and workplace hygiene and sanitation.",
     educationTitle: "Academic Information",
     educationDetails: [
       { label: "Education", value: "Bachelor of Nutrition (S1 Gizi)" },
       { label: "University", value: "Universitas Muhammadiyah Cirebon" },
       { label: "Status", value: "Graduate" },
-      { label: "Cumulative GPA", value: "3.54 / 4.00" },
+      { label: "Cumulative GPA", value: "3.38 / 4.00" },
     ],
     strengthsTitle: "Key Strengths & Character",
     personalTraits: [

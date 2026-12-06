@@ -56,7 +56,7 @@ export default function Navbar() {
         >
           <span className="w-2 h-2 rounded-full bg-[#8CF12E] group-hover:scale-125 transition-transform duration-200 shadow-[0_0_8px_#8CF12E]" />
           <span className="tracking-tight font-bold">
-            Lahana<span className="text-[#8CF12E]">.dev</span>
+            Lahana<span className="text-[#8CF12E]"> Deling S.Gz</span>
           </span>
         </a>
 

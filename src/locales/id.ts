@@ -18,19 +18,19 @@ export const id: LocaleTranslations = {
     headlinePart3: "Hidup Lebih Sehat",
     tagline: "Ilmu Gizi & Kualitas Pangan",
     description:
-      "Halo! Saya Lahana Deling, lulusan S1 Gizi dari Universitas Muhammadiyah Cirebon dengan IPK 3,54. Saya memiliki ketertarikan pada bidang gizi, pelayanan makanan, produksi pangan, serta upaya mendukung pola hidup yang lebih sehat.",
+      "Halo! Saya Lahana Deling, lulusan S1 Gizi dari Universitas Muhammadiyah Cirebon dengan IPK 3,38. Saya memiliki ketertarikan pada bidang gizi, pelayanan makanan, produksi pangan, serta upaya mendukung pola hidup yang lebih sehat.",
     btnExplore: "Jelajahi Portofolio",
     btnConnect: "Hubungi Saya",
     btnExperience: "Pengalaman Kerja",
     academicBadge: "S1 GIZI",
-    gpaValue: "3,54",
+    gpaValue: "3,38",
     gpaScale: "/ 4,00",
     gpaLabel: "Indeks Prestasi Kumulatif",
     university: "Universitas Muhammadiyah Cirebon",
     graduateLabel: "Lulusan Sarjana Gizi",
     stats: [
       { value: "S1 Gizi", label: "Lulusan Sarjana Gizi" },
-      { value: "3,54", label: "Indeks Prestasi Kumulatif" },
+      { value: "3,38", label: "Indeks Prestasi Kumulatif" },
       { value: "2", label: "Pengalaman Kerja" },
       { value: "2022", label: "Tahun Masuk Kuliah" },
     ],
@@ -41,13 +41,13 @@ export const id: LocaleTranslations = {
     headlineHighlight: "Gizi",
     headlinePart2: "dan Kehidupan Sehat",
     description:
-      "Saya Lahana Deling, lulusan S1 Gizi dari Universitas Muhammadiyah Cirebon dengan IPK 3,54. Saya merupakan pribadi yang teliti, bertanggung jawab, dan memiliki komitmen tinggi. Saya memiliki ketertarikan pada bidang gizi, pangan, dan pola hidup sehat. Melalui latar belakang pendidikan serta pengalaman kerja, saya telah mengembangkan kemampuan komunikasi, kerja sama tim, produksi makanan, pelayanan, serta menjaga kebersihan dan sanitasi lingkungan kerja.",
+      "Saya Lahana Deling, lulusan S1 Gizi dari Universitas Muhammadiyah Cirebon dengan IPK 3,38. Saya merupakan pribadi yang teliti, bertanggung jawab, dan memiliki komitmen tinggi. Saya memiliki ketertarikan pada bidang gizi, pangan, dan pola hidup sehat. Melalui latar belakang pendidikan serta pengalaman kerja, saya telah mengembangkan kemampuan komunikasi, kerja sama tim, produksi makanan, pelayanan, serta menjaga kebersihan dan sanitasi lingkungan kerja.",
     educationTitle: "Informasi Profil",
     educationDetails: [
       { label: "Pendidikan", value: "Sarjana Gizi (S1 Gizi)" },
       { label: "Universitas", value: "Universitas Muhammadiyah Cirebon" },
       { label: "Status", value: "Lulusan" },
-      { label: "IPK", value: "3,54 / 4,00" },
+      { label: "IPK", value: "3,38 / 4,00" },
     ],
     strengthsTitle: "Karakter & Nilai Utama",
     personalTraits: [
